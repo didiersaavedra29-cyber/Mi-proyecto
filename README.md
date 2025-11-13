@@ -42,12 +42,13 @@ mi_primer_proyecto/
 ---
 
 ## 🧑‍🎓 Autor
-*Nombre:* [Escriba su nombre]  
+*Nombre:* [Yadir saavedra]  
 *Programa:* Análisis y Desarrollo de Software  
-*Centro de Formación:* [Nombre del centro SENA]  
+*Centro de Formación:* [Centro agroempresarial y turistico de los andes]  
 *Año:* 2025  
 
 ---
 
 ## 🏁 Estado del proyecto
 ✅ Proyecto académico completado.
+
